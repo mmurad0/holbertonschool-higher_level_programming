@@ -1,0 +1,1 @@
+Mecbur yaratdim error vermesin
